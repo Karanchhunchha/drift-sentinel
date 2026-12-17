@@ -2,7 +2,6 @@
 
 **ML data & prediction drift monitoring with data-quality gates — pure Python, zero dependencies, fully offline.**
 
-[![CI](https://github.com/Karanchhunchha/drift-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Karanchhunchha/drift-sentinel/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](pyproject.toml)
@@ -243,7 +242,7 @@ end-to-end runs including exit codes.
 
 ## Author
 
-**Karan Chhunchha** — AI Engineer (agents, LLMs, RAG, MCP) ·
+**Karan Chhunchha** — aspiring AI engineer (agents, LLMs, RAG, MCP) ·
 [GitHub](https://github.com/Karanchhunchha) ·
 [karanchhunchha.in](https://karanchhunchha.in)
 
