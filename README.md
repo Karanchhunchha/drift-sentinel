@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](pyproject.toml)
 [![Tests](https://img.shields.io/badge/tests-48%20passing-brightgreen.svg)](tests/)
+[![CI](https://github.com/Karanchhunchha/drift-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Karanchhunchha/drift-sentinel/actions/workflows/ci.yml)
 
 DriftSentinel profiles a **reference** dataset (the window your model was
 trained/validated on), then compares every **current** window against it:
