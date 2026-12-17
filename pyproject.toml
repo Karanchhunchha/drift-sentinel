@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drift-sentinel"
+version = "0.1.0"
+description = "ML data & prediction drift monitoring with data-quality gates — stdlib-only, offline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Karan Chhunchha" }]
+keywords = ["mlops", "drift-detection", "data-quality", "monitoring", "psi", "kolmogorov-smirnov"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+drift-sentinel = "drift_sentinel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Karanchhunchha/drift-sentinel"
+
+[tool.setuptools]
+packages = ["drift_sentinel"]
